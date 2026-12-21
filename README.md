@@ -6,7 +6,7 @@
 
 Font in da ART Themes
 
-Config your site in `_data/metadata.yaml`
+Config your site in `src/_data/metadata.yaml`
 
 Features: 
 
